@@ -26,7 +26,7 @@ It also integrates with Odoo via Python scripts and API Key to synchronize busin
 ---
 
 ## Tech Stack
-- C# / ASP.NET
+- Web application: C# / ASP.NET
 - HTML, CSS, JavaScript
 - SQL Server Express
 - Python (Odoo integration)
