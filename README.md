@@ -26,7 +26,7 @@ It also integrates with Odoo via Python scripts and API Key to synchronize busin
 ---
 
 ## Tech Stack
-- Web application: C# / ASP.NET
+- Web application with a Windows executable: C# / ASP.NET
 - HTML, CSS, JavaScript
 - SQL Server Express
 - Python (Odoo integration)
@@ -90,12 +90,9 @@ pip install -r requirements.txt
 ---
 
 ### 5. Run the Application
+HotelSol is a web application. It also includes a Windows executable to launch it.
 
-Execute:
-
-* `Setup.exe`
-  or
-* `HotelSol.exe`
+Run `Setup.exe` or `HotelSol.exe`.
 
 ---
 
