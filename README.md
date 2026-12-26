@@ -26,11 +26,12 @@ It also integrates with Odoo via Python scripts and API Key to synchronize busin
 ---
 
 ## Tech Stack
-
-* SQL Server Express
-* Python (integration scripts)
-* Docker (Odoo deployment)
-* Desktop application (Windows)
+- C# / ASP.NET
+- HTML, CSS, JavaScript
+- SQL Server Express
+- Python (Odoo integration)
+- Odoo (ERP)
+- Docker (Odoo deployment)
 
 ---
 
